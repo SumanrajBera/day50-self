@@ -19,6 +19,7 @@ let rangInput = {
         thumb.style.left = left ?? "50%";
         track.style.width = width ?? "50%";
         value.textContent = Math.round(val ?? ((this.max + this.min) / 2))
+        rangeBox.dataset.value = Math.round(val ?? ((this.max + this.min) / 2))
     },
     handleThumbDown: function (e) {
         this.mousedown = true;
